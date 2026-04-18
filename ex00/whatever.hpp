@@ -4,7 +4,7 @@
 #include <iostream>
 
 template<typename T>
-void Print(T& a, T& b)
+void Print(T const & a, T const & b)
 {
 	std::cout << "arg1: " << a << std::endl;
 	std::cout << "arg2: " << b << std::endl;
@@ -19,7 +19,7 @@ void swap(T& a, T& b)
 }
 
 template<typename T>
-T const& min(T& a, T& b)
+T const& min(T const & a, T const & b)
 {
 	if (b <= a)
 		return b;
@@ -27,7 +27,7 @@ T const& min(T& a, T& b)
 }
 
 template<typename T>
-T max(T& a, T& b)
+T const& max(T const & a, T const & b)
 {
 	if (b >= a)
 		return b;
