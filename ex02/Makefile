@@ -1,7 +1,7 @@
 CXX			:= c++
 CXXFLAGS	:= -Wall -Wextra -Werror -g -std=c++14
 
-SRC			:= test_main.cpp
+SRC			:= main.cpp
 NAME		:= array
 OBJDIR		:= obj
 OBJ			:= $(SRC:%.c=$(OBJDIR)/%.o)

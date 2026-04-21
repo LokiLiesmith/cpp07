@@ -2,7 +2,7 @@
 #define ARRAY_HPP
 
 #include <iostream>
-
+//with test_main
 template<typename T1, typename T2>
 class Pair
 {
@@ -29,28 +29,21 @@ template<typename T>
 class Array
 {
 	private:
+		unsigned int arr_size;
+		T* arr_ptr;
+	
 	public:
 		Array();
-		Array(T value);
-		Array(const Array& other);
-		const Array& operator=(const Array& other);
+		Array(unsigned int size);
+		Array(const Array<T>& other);
+		Array<T>& operator=(const Array<T>& other);
 		~Array();
+	
+		const T& operator[](unsigned int i) const;
+		T& operator[](unsigned int i);
+		unsigned int size() const;
+		T* getPtr();
 };
 
-
-template<typename T>
-Array<T>::Array(T value)
-{
-	std::cout << "T-Array constructor called" << std::endl;
-	std::cout << "Value: " << value << std::endl;
-};
-
-template<typename T>
-Array<T>::Array();
-template<typename T>
-Array<T>::~Array();
-
-
-
-
+#include "Array.tpp"
 #endif
